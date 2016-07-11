@@ -1,19 +1,19 @@
 #ER Model
-![ER Model](https://github.com/Team-LANS/Lepta/blob/master/Schema/ERModel.png)
+![ER Model](https://github.com/Team-LANS/lepta/blob/master/wiki/res/ERModel.png)
 
 #Schema
-User (**Name**, Password, Color)  
-Bill (**Timestamp**, *User.Name*, Total)  
-Item (**Description**, *Bill.Timestamp*, *Bill.Name*, Price)  
-Assigned_Item (**Description**, *Bill.Timestamp*, *Bill.Name*, Archived)  
-owns (**User.Name**, **Assigned_Item.Description**, **Assigned_Item.Timestamp**, **Assigned_Item.Name**)
+User (**Name**, Color, Password)  
+Bill (**Nr**, Status, Timestamp, User.Name)  
+Item (**Id**, *Bill.Nr*, Description, Price)  
+owns (**User.Name**, **Item.Nr**, **Item.Id**)
 
-#Attribute Description
-- ARCHIVED: Boolean
+#Attributes
 - COLOR: 
-- DESCRIPTION: String *(e.g. butter, milk,...)*
+- DESCRIPTION: String
+- ID: Integer
 - NAME: String
+- NR: Integer
 - PASSWORD: 
 - PRICE: Double
+- STATUS: *new, assigned* or *archived*
 - TIMESTAMP: 
-- TOTAL: Double

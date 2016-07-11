@@ -24,8 +24,8 @@
 **Preconditions:** The user is not logged in.  
 **Postconditions:** The user is logged in.  
 
-**Normal flow:** When the user is not logged in he/she is presented with two text input fields. Upon entering the correct user name and password, he or she is logged into the platform. The password should not be viewed.
-**Alternative flow:** The user may select to stay logged in. In this case, he/she will not be prompted to enter user name/password upon visiting the site the next time. 
+**Normal flow:** When the user is not logged in he/she is presented with two text input fields. Upon entering the correct user name and password, he or she is logged into the platform. The password should not be viewed.  
+**Alternative flow:** The user may select to stay logged in. In this case, he/she will not be prompted to enter user name/password upon visiting the site the next time.   
 **Error flow:** When entering a user name or password that is not valid, an error message is shown. 
 
 ## User Logout
@@ -47,7 +47,7 @@ for those users is possible.
 
 **Normal flow:** When visiting the site, if no users have been created to date,
 the user is presented with a screen prompting him to create accounts for
-him/herself and his/her partner. The user then can enter a user name and password for himself, and for the partner. After confirming the input the user is logged in. When the other user logs in for the first time, he/she is prompted to change their password.   
+him/herself and his/her partner. The user then can enter a user name and password for himself/herself, and for the partner. After confirming the input the user is logged in. When the other user logs in for the first time, he/she is prompted to change their password.   
 **Alternative flow:** -  
 **Error flow:** When setting an invalid user name or password, and error message is shown.  
 
@@ -87,12 +87,12 @@ save button, an error is shown. The user has to change his/her data before he/sh
 ## Review imported receipts
 *A logged in user may review imported receipts/images.*
 
-**Preconditions:** The user has imported receipts by providing images. 
+**Preconditions:** The user has imported receipts by providing images.  
 **Postconditions:** The imported receipts and receipt items are in the database. 
 
 **Normal flow:** After importing receipt images, the user is provided with a view where he/she can confirm that the imported data is correct. Here, the parsed receipts, and receipt items are shown side by side with the imported image. The user may change parsed data, such as date, price of individual items, and name of individual items. By confirming that all is correct the receipt items are saved.  
 **Alternative flow:** Imported receipts that could not be parsed are shown also. In the same side by side view, the user may add individual receipt items and such while viewing the imported receipt item. The user may add a date, and individual items with name and price.  
-**Error flow:** If imported items that could not be parsed exist and have not been edited the user is provided with a confirmation message. When editing items and providing invalid names and cost and error message is shown also.  
+**Error flow:** If imported items that could not be parsed exist and have not been edited the user is provided with a confirmation message. When editing items and providing invalid names and cost an error message is shown also.  
 
 ## Distribute items 
 *A logged in user distributes receipt items from receipts he/she paid for.*  
@@ -100,8 +100,8 @@ save button, an error is shown. The user has to change his/her data before he/sh
 **Preconditions:** The user is logged in and has some receipts and receipt items imported.  
 **Postconditions:** The bills the user edited are marked as "worked on".
 
-**Normal flow:** The user reviews each receipt with it's receipt items, as well as individual receipt items, and distributes them into one of two pots: I shared this with my partner 50/50 or "this belongs to my partner". If none of those pots where chosen that means that the item was bought for the user him/herself. The user may navigate between individual receipts. The user is provided with information how many receipts have not been reviewed yet. If the user is done, he/she may end distribution by clicking a button. 
-**Alternative flow:**The user may also view images for receipts if the receipts were imported. If no receipt items were created for imported receipts they may be created here and the distributed (see review imported receipts). 
+**Normal flow:** The user reviews each receipt with it's receipt items, as well as individual receipt items, and distributes them into one of two pots: I shared this with my partner 50/50 or "this belongs to my partner". If none of those pots where chosen that means that the item was bought for the user him/herself. The user may navigate between individual receipts. The user is provided with information how many receipts have not been reviewed yet. If the user is done, he/she may end distribution by clicking a button.  
+**Alternative flow:**The user may also view images for receipts if the receipts were imported. If no receipt items were created for imported receipts they may be created here and the distributed (see review imported receipts).  
 **Error flow:**
 
 

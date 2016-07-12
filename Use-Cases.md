@@ -1,4 +1,14 @@
+# Overview
+
+Use cases for lepta are specified here. Use cases are separated into the following categories:
+
+1. [Data](#data)
+2. [Accounts](#accounts)
+3. [Bill management](#bill-management)
+4. [Balance](#balance)
+
 # Data
+
 ## Overview
 *Information about current bills and debts is displayed. Included are:*
 
@@ -15,6 +25,38 @@
 **Normal flow:** User logs in and lands on Account Overview. The user is provided with information how much he/she owes his partner currently. This information updates when the partner makes changes using `Distribute Items`.  
 **Alternative flow:** User clicks `Back` - Button and returns to Account Overview.   
 **Error flow:** -
+
+## Get Detailed Information
+*User needs more data about current bills and opens the Detailed Information View. Included information:*
+
+- *total number of bills submitted by the user (including archived ones)*
+- *number of non-archived bills submitted by the user*
+- *how many of those bills are unassigned*
+- *total (currently) spent*
+- *total (currently) owed*
+- *number of items submitted (including archived ones)*
+- *number of non-archived submitted items*
+- *number of unassigned items (submitted by the user)*
+- *how many times have debts been paid?*
+
+**Preconditions:** User is logged in, Account Overview is displayed  
+**Postconditions:** Detailed Information View is displayed. 
+ 
+**Normal flow:** User clicks `Extras` and selects `View Details`. Detailed Information View opens.  
+**Alternative flow:** -  
+**Error flow:** -
+
+## Leave Detailed Information
+*A user wants to use other parts of the program or log out / leave the website. They close the Detailed Information View.*
+
+**Preconditions:** User is logged in, Detailed Information View is displayed.  
+**Postconditions:** Detailed Information is closed.   
+
+**Normal flow:** User clicks `Back` - Button. Detailed Information View is closed.  
+**Alternative flow:** 
+User logs out / is logged out via timeout. Detailed Information View is closed and will not be displayed at the next login.  
+**Error flow:** -
+
 
 # Accounts
 ## User Login
@@ -159,7 +201,6 @@ save button, an error is shown. The user has to change his/her data before he/sh
 User logs out / is logged out via timeout. Archive View is closed and will not be displayed at the next login.  
 **Error flow:** -
 
-
 #Balance
 
 ## Distribute items 
@@ -188,38 +229,3 @@ No new bills can be added and no unassigned bills can be assigned until the proc
 
 - User clicks `Pay Debts`, but not `Done`:  
 Nothing special happens. The user can either continue (`Done`) or return (`Back`)
-
-
----
-
-#Other 
-## Get Detailed Information
-*User needs more data about current bills and opens the Detailed Information View. Included information:*
-
-- *total number of bills submitted by the user (including archived ones)*
-- *number of non-archived bills submitted by the user*
-- *how many of those bills are unassigned*
-- *total (currently) spent*
-- *total (currently) owed*
-- *number of items submitted (including archived ones)*
-- *number of non-archived submitted items*
-- *number of unassigned items (submitted by the user)*
-- *how many times have debts been paid?*
-
-**Preconditions:** User is logged in, Account Overview is displayed  
-**Postconditions:** Detailed Information View is displayed. 
- 
-**Normal flow:** User clicks `Extras` and selects `View Details`. Detailed Information View opens.  
-**Alternative flow:** -  
-**Error flow:** -
-
-## Leave Detailed Information
-*A user wants to use other parts of the program or log out / leave the website. They close the Detailed Information View.*
-
-**Preconditions:** User is logged in, Detailed Information View is displayed.  
-**Postconditions:** Detailed Information is closed.   
-
-**Normal flow:** User clicks `Back` - Button. Detailed Information View is closed.  
-**Alternative flow:** 
-User logs out / is logged out via timeout. Detailed Information View is closed and will not be displayed at the next login.  
-**Error flow:** -

@@ -1,5 +1,5 @@
 #ER Model
-![ER Model](https://github.com/Team-LANS/lepta.wiki/blob/master/res/ERModel.png)
+![ER Model](./res/ERModel.png)
 
 #Schema
 User (**Name**, Color, Password)  

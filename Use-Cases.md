@@ -68,7 +68,7 @@ save button, an error is shown. The user has to change his/her data before he/sh
 **Preconditions:** The user is logged in.  
 **Postconditions:** A new bill has been added.  
 
-**Normal flow:** The user adds a bill manually. He/she can specify the name of the bill, the date, and the items on this bill. Per default, the current date is selected. When adding items to the bill, the user may specify name and price.
+**Normal flow:** The user adds a bill manually. He/she can specify the name of the bill, the date, and the items on this bill. Per default, the current date is selected. When adding items to the bill, the user may specify name and price.  
 **Alternative flow:** The user may specify the date when the purchase was made manually by selecting the date from a date box. The user may also choose to cancel the process by clicking a cancel button. In this case, no confirmation message is shown and the user is taken to the previous view.   
 **Error flow:** If an invalid amount, name, or date was entered, an exception message is shown. If no items have been added to the bill, also an exception message is shown. 
 
@@ -93,12 +93,12 @@ save button, an error is shown. The user has to change his/her data before he/sh
 **Error flow:** If imported items that could not be parsed exist and have not been edited the user is provided with a confirmation message. When editing items and providing invalid names and cost an error message is shown also.  
 
 ## View new bills
-*A logged in user views all new bills*
+*A logged in user views all new bills*  
 
-**Preconditions:** The user is logged in. 
-**Postconditions:** The user views new bills.
+**Preconditions:** The user is logged in.  
+**Postconditions:** The user views new bills.  
 
-**Normal flow:** A user may choose to view new bills, that is, bills that have not been distributed or archived. By selecting `My Bills - new` the user is presented with an overview over all new bills. Here, the user may choose to add new bills, distribute bills, or edit/delete bills. If no bills exist, the user instead sees a message telling him/her that no bills exist yet. 
+**Normal flow:** A user may choose to view new bills, that is, bills that have not been distributed or archived. By selecting `My Bills - new` the user is presented with an overview over all new bills. Here, the user may choose to add new bills, distribute bills, or edit/delete bills. If no bills exist, the user instead sees a message telling him/her that no bills exist yet.  
 **Alternative flow:** -  
 **Error flow:** -
 
@@ -113,12 +113,12 @@ save button, an error is shown. The user has to change his/her data before he/sh
 **Error flow:** -  
 
 ## Edit new bill
-*A logged in user edits new bills*
+*A logged in user edits new bills.*  
 
 **Preconditions:** The user has at least one new bill.  
-**Postconditions:** The bill has been edited.
+**Postconditions:** The bill has been edited.  
 
-**Normal flow:** A user may choose to edit a new bill. That is, a bill that is neither distributed or archived. By changing some stuff and selecting "save" the changes are saved.
+**Normal flow:** A user may choose to edit a new bill. That is, a bill that is neither distributed or archived. By changing some stuff and selecting "save" the changes are saved.  
 **Alternative flow:** -  
 **Error flow:** If changes are invalid (e.g. invalid names or price data) an error message is shown.  
 
@@ -169,7 +169,7 @@ User logs out / is logged out via timeout. Archive View is closed and will not b
 **Postconditions:** The bills the user edited are marked as "worked on".
 
 **Normal flow:** The user reviews each receipt with it's receipt items, as well as individual receipt items, and distributes them into one of two pots: I shared this with my partner 50/50 or "this belongs to my partner". If none of those pots where chosen that means that the item was bought for the user him/herself. The user may navigate between individual receipts. The user may confirm each individual distribution of a bill by clicking a `save` button. The user is provided with information how many receipts have not been reviewed yet. When all new bills have been submitted to this process, the user is prompted with a message telling him/her that all items are done.   
-**Alternative flow:** The user may also view images for receipts if the receipts were imported. 
+**Alternative flow:** The user may also view images for receipts if the receipts were imported.  
 **Error flow:** -
 
 

@@ -43,10 +43,10 @@ In this view, one can, similar to the detail view, inspect a bill. Furthermore, 
 This view is different for each user, depending on who initialized the `clear debt` action. In each case, the user is presented with the current balance and a button to display details for the settlement. The display details button is similar to the `share bill` view, except that assignment is not possible but bills from both users are shown.  
 Depending on the state, users can confirm the settlement, or cancel it using buttons on the top right.
 
-![Clear debt](./res/ui/Clear debt.png)  
-![Clear debt-waiting](./res/ui/Clear debt-waiting.png)  
-![Clear debt-confirm](./res/ui/Clear debt-confirm.png)  
-![Clear-debt-review](./res/ui/Clear debt-review.png)  
+![Clear debt](./res/ui/Clear debt.png)
+![Clear debt-waiting](./res/ui/Clear debt - waiting.png)  
+![Clear debt-confirm](./res/ui/Clear debt - confirm.png)
+![Clear-debt-review](./res/ui/Clear debt - review.png)  
 
 ### Options
 

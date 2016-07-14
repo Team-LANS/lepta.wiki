@@ -1,5 +1,3 @@
-## User Interface - Desktop
-
 Here design proposals for several screens of the lepta web application for desktop are provided. Navigation in this variant happens over the navigation bar, wich provides links to the four main sections of the application. The link to "Bills" provides further navigation possibilities using links to `New Bills`, `Assigned Bills` and `Archive`.
 Access to the user account and logout is provided using the menu on the top right. 
 
@@ -9,12 +7,12 @@ This screen is initial view shown to the user after login. It provides basic inf
 
 ![Home](./res/ui/Home_2.png)  
 
-## New Bills
+## New bills
 
 This screen provides an overview over all new bills. Navigation between multiple pages of bills is possible using the carets on the left and right of the bills. When hovering over a single bill, a context menu is shown providing buttons to access to `delete`, `edit` and `assign`.
 Under the navigation bar, buttons for various actions such as creating a new bill and importing one from a file, as well as sorting or filtering the list are provided.
 
-![New bills](./res/ui/New Bills.png)  
+![New bills](./res/ui/New Bills_2.png)  
 
 ## Create new 
 

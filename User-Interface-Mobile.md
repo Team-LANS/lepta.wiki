@@ -1,4 +1,3 @@
-# User Interface - Mobile
 Here design proposals for several screens of the lepta web application for mobile are provided. Navigation in the mobile variant works mostly over to burger menu on the top right. Various context dependent controls are located on the top right.
 
 ## Home

@@ -1,19 +1,28 @@
 #ER Model
-![ER Model](./res/ERModel.png)
+##Original
+The Lepta Database should look like this:  
+![ER Model](./res/er/ERModel_ORIGINAL.png)  
+
+##Adaption
+In order to be implemented with hibernate and h2, a few changes must be made:
+![ER Model](./res/er/ERModel.png)
 
 #Schema
-User (**Name**, Color, Password)  
-Bill (**Nr**, Status, Timestamp, User.Name)  
-Item (**Id**, *Bill.Nr*, Description, Price)  
-owns (**User.Name**, **Item.Nr**, **Item.Id**)
+(**Key**, *Unique*, Normal)  
+
+User (**U_Nr**, *Name*, *Color*, Password)  
+Bill (**Nr**, Status, Timestamp, User_Nr)  
+Item (**Id**, Description, Price)  
+Owner (**User_Nr**, **Item_Id**)
 
 #Attributes
-- COLOR: 
+- COLOR: Enum
 - DESCRIPTION: String
 - ID: Integer
 - NAME: String
 - NR: Integer
 - PASSWORD: 
 - PRICE: Double
-- STATUS: *new, assigned* or *archived*
+- STATUS: Enum, *new, assigned* or *archived*
 - TIMESTAMP: 
+- USER_NR: Integer

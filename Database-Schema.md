@@ -5,6 +5,7 @@ The Lepta Database should look like this:
 
 ##Adaption
 In order to be implemented with hibernate and h2, a few changes must be made:
+TEST
 ![ER Model](./res/er/ERModel.png)
 
 #Schema

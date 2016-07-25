@@ -5,6 +5,11 @@ The following colors should be used for most GUI elements:
 *Hex:* `FFFFFF`  
 *Use for:* mostly background and text on dark backgrounds
 
+##Text gray
+![Text](./res/colors/text.png)  
+*Hex:* `212121`  
+*Use for:* small and medium size text
+
 ##Light gray
 ![Light gray](./res/colors/light.png)  
 *Hex:* `ECE7E3`  
@@ -20,14 +25,10 @@ The following colors should be used for most GUI elements:
 *Hex:* `342222`  
 *Use for:* images, highlights,... (rarely!)
 
-##Text gray
-![Text](./res/colors/text.png)  
-*Hex:* `212121`  
-*Use for:* small and medium size text
-
 #Special
 ##Error color  
-*will be added soon*  
+![Error](./res/colors/error.png)  
+*Use for:* Error messages,...
 
 ##Dark blue
 ![Primary](./res/colors/primary.png)  

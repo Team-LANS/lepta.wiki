@@ -16,11 +16,13 @@
 - small
 - top right
 - 3s  
+
 *warning:*
 - error
 - closable
 - bottom center
 - 3s  
+
 *error:*
 - error
 - closable

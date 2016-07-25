@@ -28,6 +28,7 @@ The following colors should be used for most GUI elements:
 #Special
 ##Error color  
 ![Error](./res/colors/error.png)  
+*Hex:* `FA3E0C`  
 *Use for:* Error messages,...
 
 ##Dark blue

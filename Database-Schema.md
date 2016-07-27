@@ -16,13 +16,11 @@ Item (**Item_Id**, Description, Price)
 Owner (**User_Id**, **Item_Id**)
 
 #Attributes
+- ID: Integer
 - COLOR: Enum
 - DESCRIPTION: String
-- ID: Integer
 - NAME: String
-- NR: Integer
 - PASSWORD: 
 - PRICE: Double
 - STATUS: Enum, *new, assigned* or *archived*
-- TIMESTAMP: 
-- USER_NR: Integer
+- TIMESTAMP: Date

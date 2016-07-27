@@ -10,10 +10,10 @@ In order to be implemented with hibernate and h2, a few changes must be made:
 #Schema
 (**Key**, *Unique*, Normal)  
 
-User (**U_Nr**, *Name*, *Color*, Password)  
-Bill (**Nr**, Status, Timestamp, User_Nr)  
-Item (**Id**, Description, Price)  
-Owner (**User_Nr**, **Item_Id**)
+User (**User_Id**, *User_Name*, *Color*, Password)  
+Bill (**Bill_Id**, Bill_Name, Status, Timestamp, User_Id)  
+Item (**Item_Id**, Description, Price)  
+Owner (**User_Id**, **Item_Id**)
 
 #Attributes
 - COLOR: Enum
